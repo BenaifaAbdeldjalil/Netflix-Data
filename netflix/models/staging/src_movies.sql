@@ -1,8 +1,8 @@
-WITH raw_movies AS (
-    SELECT * FROM {{ source('netflix', 'r_movies') }}
+WITH raw_movies as (
+    select * from movielens.raw.raw_movies
 )
-SELECT 
-    movieId AS movie_id,
-    title,
+SELECT
+    movieID as movie_id, 
+    title, 
     genres
 FROM raw_movies

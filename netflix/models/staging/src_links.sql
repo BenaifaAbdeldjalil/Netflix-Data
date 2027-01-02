@@ -1,9 +1,8 @@
-WITH raw_links AS (
-  SELECT * FROM MOVIELENS.RAW.RAW_LINKS
+WITH raw_links as (
+    select * from movielens.raw.raw_links
 )
-
 SELECT
-  movieId AS movie_id,
-  imdbId AS imdb_id,
-  tmdbId AS tmdb_id
+	MOVIEID as movie_id,
+	IMDBID ,
+	TMDBID 
 FROM raw_links

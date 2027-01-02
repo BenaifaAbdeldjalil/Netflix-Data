@@ -1,12 +1,9 @@
-{{ config(materialized = 'table') }}
-
-WITH raw_tags AS (
-  SELECT * FROM MOVIELENS.RAW.RAW_TAGS
+WITH raw_tags as (
+    select * from movielens.raw.raw_tags
 )
-
 SELECT
-  userId AS user_id,
-  movieId AS movie_id,
-  tag,
-  TO_TIMESTAMP_LTZ(timestamp) AS tag_timestamp
+    USERID as user_id,
+	MOVIEID as movie_id,
+	TAG as tag,
+	to_timestamp_ltz(timestamp) as tags_timestamp
 FROM raw_tags

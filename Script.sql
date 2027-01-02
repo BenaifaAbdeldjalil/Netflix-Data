@@ -99,8 +99,8 @@ FILE_FORMAT = (TYPE = 'CSV' SKIP_HEADER = 1 FIELD_OPTIONALLY_ENCLOSED_BY = '"');
 
 
 -- Windows
-virtualenv venv
-venv\Scripts\activate
+py -m venv venv
+.\venv\Scripts\Activate.ps1
 
 -- MAC
 mkdir course
@@ -109,7 +109,7 @@ virtualenv venv
 . venv/bin/activate
 
 -- install dbt snowflake
-pip install dbt-snowflake==1.9.0
+pip install dbt-snowflake
 
 -- create dbt profile
 -- mac
