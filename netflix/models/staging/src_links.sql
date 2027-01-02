@@ -1,3 +1,4 @@
+{{ config(materialized='view') }}
 WITH raw_links as (
     select * from movielens.raw.raw_links
 )

@@ -1,3 +1,4 @@
+{{ config(materialized='table') }}
 with src_movies as (
     select * from {{ ref ('src_movies')}}
 )

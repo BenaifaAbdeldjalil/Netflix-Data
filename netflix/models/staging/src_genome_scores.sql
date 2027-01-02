@@ -1,3 +1,4 @@
+{{ config(materialized='view') }}
 WITH raw_genome_scores as (
     select * from movielens.raw.raw_genome_scores
 )

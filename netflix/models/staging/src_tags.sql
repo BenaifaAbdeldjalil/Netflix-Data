@@ -1,3 +1,4 @@
+{{ config(materialized='view') }}
 WITH raw_tags as (
     select * from movielens.raw.raw_tags
 )
